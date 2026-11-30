@@ -175,7 +175,7 @@ public class TransformCacheManager {
 		}
 
 		if (QuiltLoader.isDevelopmentEnvironment()) {
-			log("Not reusing previous transform cache since we're in a development environment");
+			log("Not reusing previous transform cache since the loader is in a development environment");
 			erasePreviousTransformCache(transformCacheFolder, cacheFile, null);
 			return null;
 		}
